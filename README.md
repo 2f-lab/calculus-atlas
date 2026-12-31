@@ -7,6 +7,11 @@ a worked example (problem → working → answer).
 No build step, no backend and no network calls — everything (KaTeX, fonts and
 data) is bundled locally, so the site works offline once loaded.
 
+## Live site
+
+<https://2f-lab.github.io/calculus-atlas/> — published from the `main` branch
+via GitHub Pages. Source: <https://github.com/2f-lab/calculus-atlas>.
+
 ## Run it
 
 From this folder:

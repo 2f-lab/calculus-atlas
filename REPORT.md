@@ -3,6 +3,7 @@
 **Project:** Calculus Atlas — a complete, self-contained university calculus formula atlas
 **Location:** `calculus-atlas/` (standalone; `miraa-muguka/` and `sundial-cycles/` were not modified)
 **Local URL:** <http://127.0.0.1:8001/>
+**Live site:** <https://2f-lab.github.io/calculus-atlas/> (<https://github.com/2f-lab/calculus-atlas>, public)
 **Date:** 30 December 2026
 
 ---
@@ -230,7 +231,7 @@ In the headless test environment the page becomes interactive and fully rendered
 4. **Content is hand-authored.** Formulas and examples were written and checked by data validation and spot review, not by a formal mathematical proof or a disciplinary review board. A few edge cases or notation preferences may need instructor review before classroom adoption. KaTeX renders with `strict: "ignore"` and `trust: false`, so unusual TeX inputs are tolerated rather than flagged.
 5. **No learning features beyond the atlas.** There is no progress tracking, quizzing, spaced repetition, bookmarking, dark mode, or user accounts. It is a reference and revision aid, not a course platform.
 6. **Search is literal.** All words must match (with accent folding), with no fuzzy matching or stemming; a typo yields the empty state.
-7. **Static single page, no repository/CI.** The project is not a git repository and has no automated test suite checked in; the Playwright and Node verification scripts used here live outside the project folder in a temp directory. Re-running them later requires those scripts or recreating equivalent checks.
+7. **Static single page, no checked-in tests or CI.** The project is now a public git repository (`2f-lab/calculus-atlas`, pushed to GitHub with Pages from `main`), but it has no automated test suite checked in; the Playwright and Node verification scripts used here live outside the project folder in a temp directory. Re-running them later requires those scripts or recreating equivalent checks.
 8. **Print pagination is browser-dependent.** Cards avoid internal page breaks, but exact page counts and heading placement depend on the browser's print engine.
 9. **Digital accessibility is solid but not formally audited.** The implementation uses semantic HTML, labels and focus management, but it has not been through a screen-reader walkthrough or a WCAG conformance audit.
 
