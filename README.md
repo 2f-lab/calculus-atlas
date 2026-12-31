@@ -9,8 +9,21 @@ data) is bundled locally, so the site works offline once loaded.
 
 ## Live site
 
-<https://2f-lab.github.io/calculus-atlas/> — published from the `main` branch
-via GitHub Pages. Source: <https://github.com/2f-lab/calculus-atlas>.
+Two free static hosts serve the same files:
+
+- **Cloudflare Pages:** <https://calculus-atlas-ccn.pages.dev/>
+- **GitHub Pages:** <https://2f-lab.github.io/calculus-atlas/> (published from `main`)
+
+Source: <https://github.com/2f-lab/calculus-atlas>.
+
+To redeploy to Cloudflare Pages after changing files:
+
+```powershell
+npx.cmd -y wrangler@latest pages deploy . --project-name=calculus-atlas --branch=main
+```
+
+(`wrangler login` once first; `--commit-dirty=true` silences the uncommitted-changes
+warning.) Pushing to `main` updates the GitHub Pages copy automatically.
 
 ## Run it
 

@@ -3,7 +3,8 @@
 **Project:** Calculus Atlas — a complete, self-contained university calculus formula atlas
 **Location:** `calculus-atlas/` (standalone; `miraa-muguka/` and `sundial-cycles/` were not modified)
 **Local URL:** <http://127.0.0.1:8001/>
-**Live site:** <https://2f-lab.github.io/calculus-atlas/> (<https://github.com/2f-lab/calculus-atlas>, public)
+**Live sites:** <https://calculus-atlas-ccn.pages.dev/> (Cloudflare Pages) and <https://2f-lab.github.io/calculus-atlas/> (GitHub Pages)
+**Source:** <https://github.com/2f-lab/calculus-atlas> (public)
 **Date:** 30 December 2026
 
 ---
