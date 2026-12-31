@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calculus Atlas &middot; Every formula, one clear example</title>
+  <meta name="description" content="A complete university calculus formula atlas: 138 formulas across 14 chapters, each with a plain-English description and a worked example — from limits and derivatives to series, vector calculus, differential equations and Fourier analysis.">
+  <meta name="theme-color" content="#111827">
+  <meta property="og:title" content="Calculus Atlas — Every formula, one clear example">
+  <meta property="og:description" content="138 university calculus formulas in 14 ordered chapters, each with a clear description and a worked example.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23111827'/%3E%3Ctext x='32' y='47' font-size='44' text-anchor='middle' font-family='Georgia,serif' font-style='italic' fill='%23f0b64a'%3E%E2%88%AB%3C/text%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/katex/katex.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#atlas">Skip to the formula atlas</a>
+  <div class="progress-track" aria-hidden="true"><div class="progress-bar" id="progressBar"></div></div>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Calculus Atlas — back to top">
+        <span class="brand-mark" aria-hidden="true">&int;</span>
+        <span class="brand-text">
+          <span class="brand-name">Calculus Atlas</span>
+          <span class="brand-sub">University formula companion</span>
+        </span>
+      </a>
+      <nav class="header-nav" aria-label="Primary">
+        <a href="#syllabus">Syllabus</a>
+        <a href="#atlas">Formula atlas</a>
+        <a href="#exam-tips">Exam tips</a>
+      </nav>
+      <div class="header-actions">
+        <span class="header-pill"><strong id="headerFormulaCount">138</strong> formulas</span>
+        <button class="btn btn-print" id="printBtnTop" type="button">
+          <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8" rx="1"/></svg>
+          <span>Print atlas</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-a" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-b" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="hero-eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Calculus I &ndash; IV &middot; ODEs &middot; Bonus topics</p>
+          <h1 id="heroTitle">Every formula.<br><em>One clear example.</em></h1>
+          <p class="hero-lead">A complete, chapter-by-chapter atlas of university calculus &mdash; <strong><span id="heroFormulaCount">138</span> formulas</strong>, each with a plain-English description and a worked example that shows exactly how to use it.</p>
+          <div class="hero-actions">
+            <a class="btn btn-accent btn-lg" href="#ch-1">
+              Start with Chapter 1
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-ghost btn-lg" href="#syllabus">Browse the syllabus</a>
+          </div>
+          <dl class="hero-stats" aria-label="Atlas at a glance">
+            <div>
+              <dt>Chapters</dt>
+              <dd id="statChapters">14</dd>
+            </div>
+            <div>
+              <dt>Formulas</dt>
+              <dd id="statFormulas">138</dd>
+            </div>
+            <div>
+              <dt>Worked examples</dt>
+              <dd id="statExamples">138</dd>
+            </div>
+            <div>
+              <dt>Online accounts</dt>
+              <dd>0</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <svg class="hero-curve" viewBox="0 0 620 560" fill="none">
+            <g stroke="rgba(245,239,226,.18)" stroke-width="1">
+              <path d="M20 90H600M20 170H600M20 250H600M20 330H600M20 410H600M20 490H600"/>
+              <path d="M100 30V530M180 30V530M260 30V530M340 30V530M420 30V530M500 30V530M580 30V530"/>
+            </g>
+            <path d="M70 500H600" stroke="rgba(245,239,226,.5)" stroke-width="1.5"/>
+            <path d="M70 500V40" stroke="rgba(245,239,226,.5)" stroke-width="1.5"/>
+            <path d="M70 500C150 478 182 372 250 336C320 298 352 372 420 300C472 244 500 138 590 98" stroke="#f0b64a" stroke-width="3" stroke-linecap="round"/>
+            <path d="M70 500C150 478 182 372 250 336C320 298 352 372 420 300C472 244 500 138 590 98L590 500Z" fill="url(#heroFade)"/>
+            <circle cx="250" cy="336" r="6" fill="#f0b64a"/>
+            <circle cx="420" cy="300" r="6" fill="#f0b64a"/>
+            <circle cx="250" cy="336" r="13" stroke="#f0b64a" stroke-opacity=".45" stroke-width="2"/>
+            <path d="M250 336V500" stroke="rgba(240,182,74,.55)" stroke-width="1.5" stroke-dasharray="5 6"/>
+            <text x="262" y="326" fill="rgba(245,239,226,.78)" font-size="14" font-family="Georgia, serif" font-style="italic">slope = f&#8242;(x)</text>
+            <text x="312" y="458" fill="rgba(245,239,226,.65)" font-size="14" font-family="Georgia, serif" font-style="italic">area = &#8747; f(x) dx</text>
+            <defs>
+              <linearGradient id="heroFade" x1="0" y1="100" x2="0" y2="500" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#f0b64a" stop-opacity=".2"/>
+                <stop offset="1" stop-color="#f0b64a" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+          </svg>
+
+          <div class="specimen">
+            <div class="specimen-top">
+              <span class="specimen-dots"><i></i><i></i><i></i></span>
+              <span class="specimen-file">theorem_07.1.tex</span>
+              <span class="specimen-tag">Core theorem</span>
+            </div>
+            <div class="specimen-body">
+              <p class="specimen-kicker">Theorem of the day &middot; Chapter 7</p>
+              <div class="hero-formula" id="heroFormula"></div>
+              <p class="specimen-name">Fundamental Theorem of Calculus</p>
+              <p class="specimen-caption">Differentiation and integration are inverse processes &mdash; the whole subject in a single line.</p>
+            </div>
+            <div class="specimen-foot">
+              <div><span>Derivative</span><strong>slope</strong></div>
+              <div><span>Integral</span><strong>accumulation</strong></div>
+              <div><span>Series</span><strong>approximation</strong></div>
+            </div>
+          </div>
+
+          <div class="sticky-note">
+            <span class="sticky-pin"></span>
+            <strong>Show your work.</strong>
+            <em>&mdash; every exam, ever</em>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TOPIC RIBBON ============ -->
+    <div class="topic-ribbon" aria-label="Topics covered">
+      <div class="container ribbon-inner">
+        <span class="ribbon-label">Covers</span>
+        <span>Limits</span><i></i>
+        <span>Derivatives</span><i></i>
+        <span>Integrals</span><i></i>
+        <span>Series</span><i></i>
+        <span>Polar &amp; parametric</span><i></i>
+        <span>Multivariable</span><i></i>
+        <span>Vector calculus</span><i></i>
+        <span>ODEs</span><i></i>
+        <span>Fourier</span>
+      </div>
+    </div>
+
+    <!-- ============ SYLLABUS / CHAPTER MAP ============ -->
+    <section class="syllabus" id="syllabus" aria-labelledby="syllabusTitle">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">The syllabus</p>
+            <h2 id="syllabusTitle">Fourteen chapters,<br>in the order you learn them.</h2>
+          </div>
+          <p class="section-head-note">Start at the top and work down, or jump straight to the chapter you need. Every formula follows the same pattern: <strong>formula &rarr; what it means &rarr; worked example.</strong></p>
+        </div>
+        <div class="chapter-map" id="chapterMap"></div>
+      </div>
+    </section>
+
+    <!-- ============ ATLAS ============ -->
+    <section class="atlas-section" id="atlas" aria-labelledby="atlasTitle">
+      <div class="container atlas-layout">
+        <aside class="toc" id="toc" aria-label="Chapter navigation">
+          <div class="toc-head">
+            <div>
+              <p class="eyebrow eyebrow-sm">Contents</p>
+              <p class="toc-title">Chapters</p>
+            </div>
+            <button class="toc-close" id="tocClose" type="button" aria-label="Close chapter list">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+            </button>
+          </div>
+          <nav aria-label="Chapters">
+            <ol class="toc-list" id="tocList"></ol>
+          </nav>
+          <div class="toc-tip">
+            <kbd>/</kbd>
+            <p>Press <strong>/</strong> anywhere to jump to search. Press <kbd>Esc</kbd> to clear.</p>
+          </div>
+        </aside>
+        <div class="toc-backdrop" id="tocBackdrop" aria-hidden="true"></div>
+
+        <div class="atlas-main">
+          <div class="atlas-banner">
+            <p class="eyebrow">The full atlas</p>
+            <h2 id="atlasTitle">All <span id="atlasTitleCount">138</span> formulas, chapter by chapter.</h2>
+            <div class="search-hints" id="searchHints" aria-label="Popular searches">
+              <span>Popular searches</span>
+              <button type="button" data-query="L'H&ocirc;pital">L&rsquo;H&ocirc;pital</button>
+              <button type="button" data-query="Taylor">Taylor</button>
+              <button type="button" data-query="Green">Green</button>
+              <button type="button" data-query="Laplace">Laplace</button>
+              <button type="button" data-query="curl">curl</button>
+            </div>
+          </div>
+
+          <div class="atlas-toolbar" id="atlasToolbar">
+            <button class="toc-toggle" id="tocToggle" type="button" aria-controls="toc" aria-expanded="false">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+              <span>Chapters</span>
+            </button>
+            <label class="search-wrap" for="searchInput">
+              <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+              <input type="search" id="searchInput" placeholder="Search formulas, topics or examples&hellip;" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Search formulas">
+              <kbd class="search-kbd" aria-hidden="true">/</kbd>
+            </label>
+            <div class="search-status" id="searchStatus" aria-live="polite">
+              <span id="resultCount">138 formulas &middot; 14 chapters</span>
+              <button type="button" class="clear-btn" id="clearSearch" hidden>Clear search</button>
+            </div>
+          </div>
+
+          <div id="chaptersContainer"></div>
+
+          <div class="empty-state" id="emptyState" hidden>
+            <span class="empty-symbol" aria-hidden="true">&part;</span>
+            <h3>No formula matches that search.</h3>
+            <p>Try a shorter keyword, a topic name like <em>series</em> or <em>Laplace</em>, or clear the search to browse all 14 chapters.</p>
+            <button class="btn btn-accent" type="button" id="emptyClear">Clear search</button>
+          </div>
+
+          <div class="atlas-end" id="atlasEnd">
+            <div>
+              <p class="eyebrow">End of the atlas</p>
+              <h3>That&rsquo;s all 14 chapters. Go get that A.</h3>
+            </div>
+            <div class="atlas-end-actions">
+              <button class="btn btn-ink" type="button" id="printBtnEnd">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8" rx="1"/></svg>
+                Print / save as PDF
+              </button>
+              <a class="btn btn-line" href="#top">Back to top</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXAM TIPS ============ -->
+    <section class="tips-section" id="exam-tips" aria-labelledby="tipsTitle">
+      <div class="tips-grid-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head section-head-dark">
+          <div>
+            <p class="eyebrow eyebrow-light">Exam-night protocol</p>
+            <h2 id="tipsTitle">Four moves that<br>earn marks.</h2>
+          </div>
+          <p class="section-head-note">Knowing the formula is half the battle. These habits turn a memorised line into full credit under time pressure.</p>
+        </div>
+        <div class="tips-grid">
+          <article class="tip-card">
+            <span class="tip-num">01</span>
+            <h3>Write the formula first.</h3>
+            <p>Before substituting numbers, write the general formula or theorem you are using. It secures method marks and gives your working a clear target.</p>
+          </article>
+          <article class="tip-card">
+            <span class="tip-num">02</span>
+            <h3>Check the fine print.</h3>
+            <p>Continuity for the Mean Value Theorem, convergence for term-by-term calculus, simple connectivity for conservative fields, even <em>n</em> for Simpson&rsquo;s rule. State the hypothesis you used.</p>
+          </article>
+          <article class="tip-card">
+            <span class="tip-num">03</span>
+            <h3>Estimate before you compute.</h3>
+            <p>A quick sketch, sign check or first-order approximation catches most algebra slips: an area cannot be negative, a speed cannot vanish, a probability cannot exceed 1.</p>
+          </article>
+          <article class="tip-card">
+            <span class="tip-num">04</span>
+            <h3>Finish the sentence.</h3>
+            <p>An answer without units or context leaks marks. Write &ldquo;the series converges by the ratio test&rdquo;, &ldquo;the maximum is 2500 m&sup2; at 50 m by 50 m&rdquo;, not just a bare number.</p>
+          </article>
+        </div>
+        <div class="tips-cta">
+          <p><strong>Revision plan:</strong> one chapter a day, cover the worked example, try it cold, then check. The full atlas prints cleanly into a single revision pack.</p>
+          <button class="btn btn-accent" type="button" id="printBtnTips">Print the revision pack</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="Calculus Atlas — back to top">
+          <span class="brand-mark" aria-hidden="true">&int;</span>
+          <span class="brand-text">
+            <span class="brand-name">Calculus Atlas</span>
+            <span class="brand-sub">Every formula. One clear example.</span>
+          </span>
+        </a>
+        <p>A self-contained study reference for university calculus. No accounts, no tracking, no network required after loading.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Jump to</h4>
+        <ul>
+          <li><a href="#ch-2">Limits &amp; continuity</a></li>
+          <li><a href="#ch-6">Integration techniques</a></li>
+          <li><a href="#ch-8">Sequences &amp; series</a></li>
+          <li><a href="#ch-12">Vector calculus</a></li>
+          <li><a href="#ch-13">Differential equations</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Coverage</h4>
+        <ul>
+          <li>Calculus I &ndash; III</li>
+          <li>Ordinary differential equations</li>
+          <li>Fourier series &amp; special functions</li>
+          <li><span id="footerFormulaCount">138</span> formulas &middot; <span id="footerChapterCount">14</span> chapters</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; <span id="year">2026</span> Calculus Atlas &middot; Made for students who like to see why.</span>
+      <span>Typeset locally with KaTeX &middot; Newsreader &amp; DM Sans</span>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>
+  </button>
+
+  <noscript>
+    <div class="noscript">Calculus Atlas needs JavaScript to typeset its formulas. Please enable JavaScript and reload the page.</div>
+  </noscript>
+
+  <script src="assets/katex/katex.min.js" charset="utf-8"></script>
+  <script src="assets/data/01-foundations.js" charset="utf-8"></script>
+  <script src="assets/data/02-derivative-apps.js" charset="utf-8"></script>
+  <script src="assets/data/03-integration.js" charset="utf-8"></script>
+  <script src="assets/data/04-series-geometry.js" charset="utf-8"></script>
+  <script src="assets/data/05-multivariable.js" charset="utf-8"></script>
+  <script src="assets/data/06-vector-diffeq.js" charset="utf-8"></script>
+  <script src="app.js" charset="utf-8"></script>
+</body>
+</html>
